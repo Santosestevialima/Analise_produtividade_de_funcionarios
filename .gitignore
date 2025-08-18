@@ -1,12 +1,9 @@
-﻿# Python
-_pycache_/
-*.py[cod]
-*.so
-# Envs
+
 .venv/
+.venv1/
+.venv2/
 venv/
 venv1/
 venv2/
-# IDE
-.idea/
-.vscode/
+_pycache_/
+*.pyc
