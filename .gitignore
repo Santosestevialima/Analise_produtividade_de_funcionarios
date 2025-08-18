@@ -1,17 +1,5 @@
-﻿# venv / ambientes
-venv/
-.venv/
-venv*/
-.venv*/
-
-# Python cache
-_pycache_/
-**/_pycache_/
+﻿.venv/
+.venv1/
+.venv2/
+__pycache__/
 *.pyc
-*.pyo
-*.pyd
-*.pytest_cache/
-
-# IDE
-.idea/
-.vscode/
